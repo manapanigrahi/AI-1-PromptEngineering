@@ -1,0 +1,35 @@
+Title: Expired coupon still discounts the checkout total
+
+Severity: High
+Reasoning: The issue can cause incorrect order pricing and financial impact during checkout. The report does not specify how many users are affected.
+
+Priority: P2
+Reasoning: The pricing defect should be fixed promptly, but the available details do not indicate that checkout is blocked or that an emergency fix is required.
+
+Environment:
+- Browser: Chrome
+- Device: Desktop
+- Environment: Staging
+- OS: Not specified
+- Build/version: Not specified
+
+Preconditions:
+- The user is on the checkout page.
+- An expired coupon code is available.
+
+Steps to Reproduce:
+1. Open the checkout page in Chrome on desktop in the staging environment.
+2. Enter an expired coupon code.
+3. Apply the coupon.
+4. Observe the checkout total and any validation message.
+
+Expected Result:
+- The system rejects the expired coupon.
+- An error message is displayed.
+- The coupon discount is not applied to the checkout total.
+
+Actual Result:
+- The system applies the expired coupon's discount to the checkout total instead of displaying an error.
+
+Attachments/Evidence:
+- Placeholder: Attach a screenshot showing the expired coupon and the discounted checkout total.

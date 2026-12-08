@@ -1,0 +1,38 @@
+Title: Expired coupon code still applies discount during checkout
+
+Severity: High
+Priority: P2
+
+Environment:
+- Browser: Google Chrome (latest)
+- OS: Windows 11
+- Environment: Staging
+- Build/Version: Not specified
+
+Preconditions:
+- User is on the checkout page with at least one eligible cart item.
+- The cart total is greater than zero.
+- An expired coupon code is available for testing.
+
+Steps to Reproduce:
+1. Open the checkout page in Chrome on desktop.
+2. Add one or more items to the cart.
+3. Enter an expired coupon code in the promo/discount field.
+4. Click "Apply" or submit the promo code.
+5. Observe the discount and total amount.
+
+Expected Result:
+- The system should reject the expired coupon code.
+- A clear validation message such as "This coupon has expired" should be displayed.
+- The total price should remain unchanged.
+- No discount should be applied to the order.
+
+Actual Result:
+- The expired coupon code is still accepted.
+- The discount is applied to the total despite the code being expired.
+- The user is not shown an error or validation message.
+- The checkout total is incorrectly reduced.
+
+Attachments/Evidence:
+- Screenshot of the checkout page showing the expired coupon applied with a reduced total.
+- Console/network logs, if available, to confirm the promo validation response.

@@ -1,0 +1,38 @@
+Title: Expired coupon is accepted and discounts the checkout total
+
+Severity: High
+Reasoning: Applying an expired coupon causes incorrect order pricing and may result in financial loss. The number of affected users and availability of a workaround were not provided.
+
+Priority: P2
+Reasoning: The pricing issue should be addressed promptly because it affects checkout, but the available details do not establish its reach or whether it blocks purchases.
+
+Environment:
+- Browser: Chrome
+- Device: Desktop
+- Environment: Staging
+- OS: Not specified
+- Build/version: Not specified
+- URL: Not provided
+
+Preconditions:
+- The checkout page is open.
+- An expired coupon code is available.
+
+Steps to Reproduce:
+1. Open the checkout page in Chrome on desktop in the staging environment.
+2. Enter an expired coupon code in the coupon field.
+3. Apply the coupon.
+4. Check the order total and whether an error message appears.
+
+Expected Result:
+- The expired coupon is rejected.
+- An error message explains that the coupon is expired.
+- The order total is not reduced.
+
+Actual Result:
+- The expired coupon is accepted and its discount is applied to the order total.
+- No error message is shown.
+
+Attachments/Evidence:
+- Placeholder: Attach a screenshot of the checkout total after applying the expired coupon.
+- Coupon code, exact error/message text, and before/after totals were not provided.

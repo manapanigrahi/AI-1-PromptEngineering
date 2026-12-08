@@ -1,0 +1,48 @@
+﻿Title: Expired coupon code still applies discount during checkout
+
+Severity: High
+Reasoning: This issue blocks a core purchase workflow and can lead to incorrect pricing and lost revenue, but it does not prevent checkout from being completed in all cases. It affects users who attempt to use expired promotions and has direct financial impact.
+
+Priority: P2
+Reasoning: The bug is urgent because it affects a revenue-related checkout behavior, but a temporary workaround exists by manually validating the coupon before purchase or avoiding expired codes. It should be fixed before broader promotional rollout, but it does not require immediate emergency response.
+
+Environment:
+- Browser: Google Chrome (latest stable)
+- OS: Windows 11
+- Environment: Staging
+- Build/Version: Staging deployment, version not specified
+- Device: Desktop
+- URL: https://staging.example.com/checkout
+
+Preconditions:
+- The user is on the checkout page for a cart with at least one eligible item.
+- The cart total is greater than zero.
+- A known expired coupon code is available for testing, for example: SAVE20_EXPIRED.
+- The user has not already applied any discount code.
+
+Steps to Reproduce:
+1. Open the checkout page in a desktop Chrome browser using the staging environment URL: https://staging.example.com/checkout.
+2. Add one item to the cart with a total amount greater than zero.
+3. Click the promo code field labeled "Add promo code" or similar.
+4. Enter the expired coupon code SAVE20_EXPIRED exactly as shown.
+5. Click the "Apply" button.
+6. Wait for the page to refresh or the discount summary to update.
+7. Review the order summary and total amount.
+
+Expected Result:
+- The system should reject the expired coupon code.
+- An error message should appear, such as "This coupon has expired" or "Coupon code is invalid or expired."
+- The discount amount should remain $0.00.
+- The order total should remain unchanged.
+- The transaction should not proceed with a discount that was not valid.
+
+Actual Result:
+- The expired coupon code is accepted without validation.
+- The discount is applied to the order total even though the code is expired.
+- No error message is displayed to inform the user that the coupon is invalid.
+- The final total is incorrectly reduced below the expected amount.
+
+Attachments/Evidence:
+- Screenshot showing the expired coupon applied and the discount reflected in the order total.
+- Screenshot of the checkout page before and after applying the coupon.
+- Network request/response evidence for the promo validation API if available.

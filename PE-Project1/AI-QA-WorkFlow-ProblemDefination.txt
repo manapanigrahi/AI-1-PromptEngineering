@@ -1,0 +1,30 @@
+User story:
+“As a registered user, I want to reset my password using my email address so that I can regain account access.”
+
+Acceptance criteria:
+
+ - The user can request a password-reset link with a registered email address.
+
+ - The link expires after 15 minutes.
+
+ - The user can set a new password meeting password-policy rules.
+
+ - The reset link can be used only once.
+
+ - An invalid or unregistered email must not reveal whether an account exists.
+
+ - The system logs password-reset events without exposing sensitive information.
+
+Workflow
+
+User story + acceptance criteria + API/UI specification
+                         ↓
+          AI generates initial test scenarios
+                         ↓
+       QA reviews, corrects, and prioritizes cases
+                         ↓
+ AI produces detailed test cases and automation candidates
+                         ↓
+       QA approves cases and adds them to test repository
+                         ↓
+ AI-assisted automation script draft → SDET review → CI/CD execution

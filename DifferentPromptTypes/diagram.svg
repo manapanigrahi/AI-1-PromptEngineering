@@ -1,0 +1,45 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1175.04 224" width="1175.04" height="224" id="m37118f__root" data-diagram-type="mindmap">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path,.mercat path.m-edge{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .t-label-strong{font-size:13px;font-weight:700}</style>
+  <style data-mercat-style="theme-light">#m37118f__root{--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-inner-stroke:#e4e4e4}</style>
+  <style data-mercat-style="theme-dark">#m37118f__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-inner-stroke:#373737}</style>
+  <style data-mercat-style="type">#m37118f__root .mindmap-node-0{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:2px}#m37118f__root .mindmap-edge-0{fill:none;stroke:var(--m-line);stroke-width:2px}#m37118f__root .mindmap-label-root{fill:var(--m-text);font-size:11.5px;font-weight:700}#m37118f__root .mindmap-label-branch{fill:var(--m-text);font-size:10px;font-weight:700}</style>
+  <style data-mercat-style="diagram">#m37118f__root .mindmap-node-1{fill:#f2f2f2;stroke:var(--m-node-stroke);stroke-width:1.5px}#m37118f__root .mindmap-node-2{fill:#f8f8f8;stroke:var(--m-inner-stroke);stroke-width:1.2px}#m37118f__root.dark .mindmap-node-1{fill:#2b2b2b}#m37118f__root.dark .mindmap-node-2{fill:#252525}</style>
+  <g class="mercat mercat-mindmap">
+    <g class="connections">
+      <g id="m37118f__edge__You_20are_20writing_20one_20section_20of_20a_20comprehensive_20guide_2e__user_5fquery__0">
+        <path d="M 587.52 64 C 587.52 107.2, 77.85 116.8, 77.85 160" class="m-edge m-path mindmap-edge-0"/>
+      </g>
+      <g id="m37118f__edge__You_20are_20writing_20one_20section_20of_20a_20comprehensive_20guide_2e__Full_20Outline_3a__0">
+        <path d="M 587.52 64 C 587.52 107.2, 171.76 116.8, 171.76 160" class="m-edge m-path mindmap-edge-0"/>
+      </g>
+      <g id="m37118f__edge__You_20are_20writing_20one_20section_20of_20a_20comprehensive_20guide_2e__full_5fskeleton__0">
+        <path d="M 587.52 64 C 587.52 107.2, 269.57 116.8, 269.57 160" class="m-edge m-path mindmap-edge-0"/>
+      </g>
+      <g id="m37118f__edge__You_20are_20writing_20one_20section_20of_20a_20comprehensive_20guide_2e__Your_20Task_3a_20Write_20a_20detailed_2c_20self-contained_20explanation_20ONLY_20for_20Point_20_7b_7b_20point_5fnumber_20_7d_7d_20_28_22_7b_7b_20point_5ftitle_20_7d_7d_22_29_2e_20Do_20not_20repeat_20other_20sections_20or_20add_20an_20intro_2foutro_2e__0">
+        <path d="M 587.52 64 C 587.52 107.2, 731.18 116.8, 731.18 160" class="m-edge m-path mindmap-edge-0"/>
+      </g>
+    </g>
+    <g class="nodes">
+      <g class="m-node node-item" id="m37118f__node__You_20are_20writing_20one_20section_20of_20a_20comprehensive_20guide_2e">
+        <rect x="423.58" y="36" width="327.89" height="28" rx="14" ry="14" class="m-shape mindmap-node-0"/>
+        <text x="587.52" y="50" class="m-label t-label-strong mindmap-label-root" text-anchor="middle">You are writing one section of a comprehensive guide.</text>
+      </g>
+      <g class="m-node node-item" id="m37118f__node__user_5fquery">
+        <polygon points="47.57,160 108.12,160 115.69,174 108.12,188 47.57,188 40,174" class="m-shape mindmap-node-1"/>
+        <text x="77.85" y="174" class="m-label t-label-strong mindmap-label-branch" text-anchor="middle">user_query</text>
+      </g>
+      <g class="m-node node-item" id="m37118f__node__Full_20Outline_3a">
+        <rect x="131.69" y="160" width="80.13" height="28" rx="4" ry="4" class="m-shape mindmap-node-1"/>
+        <text x="171.76" y="174" class="m-label t-label-strong mindmap-label-branch" text-anchor="middle">Full Outline:</text>
+      </g>
+      <g class="m-node node-item" id="m37118f__node__full_5fskeleton">
+        <polygon points="236.17,160 302.96,160 311.31,174 302.96,188 236.17,188 227.82,174" class="m-shape mindmap-node-1"/>
+        <text x="269.57" y="174" class="m-label t-label-strong mindmap-label-branch" text-anchor="middle">full_skeleton</text>
+      </g>
+      <g class="m-node node-item" id="m37118f__node__Your_20Task_3a_20Write_20a_20detailed_2c_20self-contained_20explanation_20ONLY_20for_20Point_20_7b_7b_20point_5fnumber_20_7d_7d_20_28_22_7b_7b_20point_5ftitle_20_7d_7d_22_29_2e_20Do_20not_20repeat_20other_20sections_20or_20add_20an_20intro_2foutro_2e">
+        <rect x="327.31" y="160" width="807.73" height="28" rx="4" ry="4" class="m-shape mindmap-node-1"/>
+        <text x="731.18" y="174" class="m-label t-label-strong mindmap-label-branch" text-anchor="middle">Your Task: Write a detailed, self-contained explanation ONLY for Point {{ point_number }} ("{{ point_title }}"). Do not repeat other sections or add an intro/outro.</text>
+      </g>
+    </g>
+  </g>
+</svg>
